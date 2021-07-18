@@ -79,7 +79,7 @@ Body example: `{
 
 | Name     | Logout           |
 | ------------- |:-------------:|
-| Method | GET |
+| Method | PATCH |
 | endpoint      | `<host>/users/logout` |
 | Body      | NO |
 | AuthHeader | YES |
